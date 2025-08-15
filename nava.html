@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navavidya Educational Organization</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    .nav-link:hover { color: #2563eb; transition: all 0.3s; }
+  </style>
+</head>
+<body class="text-gray-800 bg-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-2xl font-bold text-blue-700">NAVAVIDYA</h1>
+      <nav class="space-x-6 text-sm font-medium">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-blue-800 text-white">
+    <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://images.unsplash.com/photo-1559757175-5700dde67548?auto=format&fit=crop&w=1470&q=80');"></div>
+    <div class="relative z-10 max-w-5xl mx-auto text-center py-32 px-6">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Empowering Minds. Shaping Futures.</h2>
+      <p class="text-lg md:text-xl">Navavidya Educational Organization - Your partner in academic success.</p>
+      <a href="#contact" class="mt-8 inline-block bg-white text-blue-800 px-6 py-3 font-semibold rounded-full shadow hover:bg-blue-100 transition">Get Started</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+      <h2 class="text-3xl font-semibold mb-6 text-blue-800">About Us</h2>
+      <p class="text-lg leading-relaxed">
+        At Navavidya, we believe education is the gateway to a better future. As a dedicated educational consultancy, we specialize in guiding students toward academic and career excellence through expert counseling, strategic planning, and personalized mentorship.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-semibold text-center text-blue-800 mb-12" data-aos="fade-up">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-blue-600 mb-4">
+            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c1.657 0 3-1.343 3-3S13.657 2 12 2 9 3.343 9 5s1.343 3 3 3z"></path>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 14c-4.418 0-8 1.79-8 4v2h16v-2c0-2.21-3.582-4-8-4z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-center mb-2">Career Counseling</h3>
+          <p class="text-center">Identify your strengths and discover the career path that best fits your goals and personality.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-blue-600 mb-4">
+            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m2 0a2 2 0 100-4H7a2 2 0 100 4m2 0a2 2 0 100 4h6a2 2 0 100-4m-6 0a2 2 0 100-4"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-center mb-2">University Admissions</h3>
+          <p class="text-center">Comprehensive support with application planning, documentation, and interviews for top institutions.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+          <div class="text-blue-600 mb-4">
+            <svg class="w-10 h-10 mx-auto" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16l4-4 4 4m0 0l-4 4-4-4m4-12v16"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-center mb-2">Test Preparation</h3>
+          <p class="text-center">Expert tips, resources, and mock tests for competitive exams like SAT, GRE, IELTS, and more.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+      <h2 class="text-3xl font-semibold mb-8 text-blue-800">Testimonials</h2>
+      <div class="space-y-6">
+        <div class="bg-gray-100 p-6 rounded-lg shadow" data-aos="fade-right">
+          <p class="italic">"Navavidya’s team helped me every step of the way — from choosing my major to securing a scholarship!"</p>
+          <div class="mt-2 text-right font-semibold text-blue-600">– Priya M.</div>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-lg shadow" data-aos="fade-left">
+          <p class="italic">"The personalized attention and professional advice I received were exceptional. Highly recommend!"</p>
+          <div class="mt-2 text-right font-semibold text-blue-600">– Arjun R.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="consultancy-showcase">
+  <div class="floating-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">NAVAVIDYA GROUP</h2>
+      <p class="section-subtitle">Transforming Education in Trivandrum</p>
+      <div class="header-divider">
+        <span class="divider-line"></span>
+        <i class="fas fa-graduation-cap divider-icon"></i>
+        <span class="divider-line"></span>
+      </div>
+    </div>
+    
+    <div class="info-showcase">
+      <!-- Founders Card -->
+      <div class="showcase-card founder-card">
+        <div class="card-bg"></div>
+        <div class="card-content">
+          <div class="card-icon">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3>Visionary Founders</h3>
+          <div class="card-divider"></div>
+          <ul class="elegant-list">
+            <li>
+              <span class="list-icon"><i class="fas fa-star"></i></span>
+              <span class="list-text">Abin AG</span>
+            </li>
+            <li>
+              <span class="list-icon"><i class="fas fa-star"></i></span>
+              <span class="list-text">Akshay Raju</span>
+            </li>
+            <li>
+              <span class="list-icon"><i class="fas fa-star"></i></span>
+              <span class="list-text">Jithu P Jose</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Contact Card -->
+      <div class="showcase-card contact-card">
+        <div class="card-bg"></div>
+        <div class="card-content">
+          <div class="card-icon">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3>Get In Touch</h3>
+          <div class="card-divider"></div>
+          <ul class="elegant-list">
+            <li>
+              <span class="list-icon"><i class="fas fa-phone-volume"></i></span>
+              <a href="tel:+918943940539" class="list-text">+91 8943940539</a>
+            </li>
+            <li>
+              <span class="list-icon"><i class="fas fa-mobile-alt"></i></span>
+              <a href="tel:+919495304569" class="list-text">+91 94953 04569</a>
+            </li>
+            <li>
+              <span class="list-icon"><i class="fas fa-phone-square"></i></span>
+              <a href="tel:+918590475216" class="list-text">+91 85904 75216</a>
+            </li>
+          </ul>
+        </div>
+        <div class="card-ribbon">24/7 Available</div>
+      </div>
+      
+      <!-- Location Card -->
+      <div class="showcase-card location-card">
+        <div class="card-bg"></div>
+        <div class="card-content">
+          <div class="card-icon">
+            <i class="fas fa-map-marked-alt"></i>
+          </div>
+          <h3>Our Location</h3>
+          <div class="card-divider"></div>
+          <div class="location-details">
+            <i class="fas fa-building"></i>
+            <p>Vellarda City, Trivandrum</p>
+          </div>
+          <a href="https://maps.google.com/?q=Vellarda+City+Trivandrum" target="_blank" class="map-btn">
+            <i class="fas fa-directions"></i> Get Directions
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* Base Styles */
+  :root {
+    --primary: #6c63ff;
+    --secondary: #4d44db;
+    --accent: #ff6584;
+    --light: #f8f9fa;
+    --dark: #2c3e50;
+    --text: #4a4a4a;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+  }
+  
+  /* Section Styles */
+  .consultancy-showcase {
+    position: relative;
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    overflow: hidden;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+  }
+  
+  /* Floating Shapes */
+  .floating-shapes {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    overflow: hidden;
+  }
+  
+  .shape {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(108, 99, 255, 0.1);
+    filter: blur(60px);
+  }
+  
+  .shape-1 {
+    width: 300px;
+    height: 300px;
+    top: -100px;
+    left: -100px;
+    animation: float 8s ease-in-out infinite;
+  }
+  
+  .shape-2 {
+    width: 400px;
+    height: 400px;
+    bottom: -150px;
+    right: -100px;
+    animation: float 10s ease-in-out infinite 2s;
+  }
+  
+  .shape-3 {
+    width: 200px;
+    height: 200px;
+    top: 50%;
+    left: 30%;
+    animation: float 7s ease-in-out infinite 1s;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0) translateX(0);
+    }
+    50% {
+      transform: translateY(-20px) translateX(20px);
+    }
+  }
+  
+  /* Header Styles */
+  .section-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  
+  .section-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 10px;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+  }
+  
+  .section-subtitle {
+    font-size: 1.2rem;
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+  
+  .header-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 300px;
+  }
+  
+  .divider-line {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(to right, transparent, var(--primary), transparent);
+  }
+  
+  .divider-icon {
+    margin: 0 15px;
+    color: var(--primary);
+    font-size: 1.5rem;
+  }
+  
+  /* Card Grid */
+  .info-showcase {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+  
+  /* Card Styles */
+  .showcase-card {
+    position: relative;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+  
+  .showcase-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .card-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(248,248,248,0.9) 100%);
+    z-index: 1;
+    backdrop-filter: blur(5px);
+  }
+  
+  .card-content {
+    position: relative;
+    z-index: 2;
+    padding: 40px 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .card-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(to bottom right, var(--primary), var(--secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    color: white;
+    font-size: 2rem;
+    box-shadow: 0 10px 20px rgba(108, 99, 255, 0.3);
+  }
+  
+  .showcase-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .card-divider {
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(to right, var(--primary), var(--accent));
+    margin: 0 auto 25px;
+    border-radius: 3px;
+  }
+  
+  /* List Styles */
+  .elegant-list {
+    list-style: none;
+    width: 100%;
+  }
+  
+  .elegant-list li {
+    padding: 12px 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+  }
+  
+  .elegant-list li:last-child {
+    border-bottom: none;
+  }
+  
+  .list-icon {
+    width: 30px;
+    height: 30px;
+    background: rgba(108, 99, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: var(--primary);
+  }
+  
+  .list-text {
+    flex: 1;
+    font-weight: 500;
+  }
+  
+  .elegant-list a {
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .elegant-list a:hover {
+    color: var(--primary);
+  }
+  
+  /* Location Specific */
+  .location-details {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    background: rgba(108, 99, 255, 0.05);
+    padding: 15px 20px;
+    border-radius: 10px;
+    width: 100%;
+  }
+  
+  .location-details i {
+    font-size: 1.5rem;
+    color: var(--primary);
+    margin-right: 15px;
+  }
+  
+  .location-details p {
+    font-weight: 500;
+    margin: 0;
+  }
+  
+  /* Buttons */
+  .map-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: auto;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+  }
+  
+  .map-btn i {
+    margin-right: 8px;
+  }
+  
+  .map-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(108, 99, 255, 0.4);
+    color: white;
+  }
+  
+  /* Ribbon */
+  .card-ribbon {
+    position: absolute;
+    top: 15px;
+    right: -30px;
+    background: var(--accent);
+    color: white;
+    padding: 5px 35px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transform: rotate(45deg);
+    box-shadow: 0 2px 10px rgba(255, 101, 132, 0.3);
+    z-index: 3;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .section-title {
+      font-size: 2.2rem;
+    }
+    
+    .info-showcase {
+      grid-template-columns: 1fr;
+    }
+    
+    .showcase-card {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+  }
+</style>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 bg-blue-50">
+    <div class="max-w-xl mx-auto text-center" data-aos="fade-up">
+      <h2 class="text-3xl font-semibold mb-6 text-blue-800">Contact Us</h2>
+      <p class="mb-6">We’re happy to answer your questions and help you get started. Reach out today!</p>
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg border border-gray-300" required />
+        <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg border border-gray-300" required />
+        <textarea placeholder="Your Message" rows="4" class="w-full p-3 rounded-lg border border-gray-300" required></textarea>
+        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white text-center py-6 border-t">
+    <p class="text-sm text-gray-500 mb-2">© <span id="year"></span> Navavidya Educational Organization. All rights reserved.</p>
+    <div class="flex justify-center space-x-4">
+      <a href="#" class="text-blue-500 hover:text-blue-700">Facebook</a>
+      <a href="#" class="text-blue-500 hover:text-blue-700">LinkedIn</a>
+      <a href="#" class="text-blue-500 hover:text-blue-700" style="background-image: url(https://www.instagram.com/navavidya__?igsh=bm82MGRiOWk0Yndl);">Instagram  </a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+
+</body>
+</html>
